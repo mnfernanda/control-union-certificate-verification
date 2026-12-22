@@ -1,0 +1,13 @@
+# Kredensial dan konfigurasi
+wp-config.php
+.env
+
+# Data hasil export
+certificates-*.csv
+*.sql
+*.sql.gz
+
+# Backup dan log
+*.zip
+*.tar.gz
+*.log
